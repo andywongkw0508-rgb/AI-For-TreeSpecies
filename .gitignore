@@ -9,6 +9,7 @@ data/prepared/*
 models/
 runs/*
 !runs/ssl4eo_temporal/
+!runs/spatial_cnn/
 *.zip
 TreeSatAI_Label_Data/
 Project Introduction.pdf

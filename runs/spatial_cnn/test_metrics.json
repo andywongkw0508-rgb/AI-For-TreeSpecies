@@ -1,0 +1,135 @@
+{
+  "accuracy": 0.7081184336198663,
+  "macro_f1": 0.5801537412620538,
+  "weighted_f1": 0.6994757899278682,
+  "top3_accuracy": 0.9167144221585483,
+  "classification_report": {
+    "alder": {
+      "precision": 0.5982142857142857,
+      "recall": 0.4908424908424908,
+      "f1-score": 0.5392354124748491,
+      "support": 273.0
+    },
+    "birch": {
+      "precision": 0.6727941176470589,
+      "recall": 0.8061674008810573,
+      "f1-score": 0.7334669338677354,
+      "support": 227.0
+    },
+    "black pine": {
+      "precision": 0.33707865168539325,
+      "recall": 0.45454545454545453,
+      "f1-score": 0.3870967741935484,
+      "support": 66.0
+    },
+    "cherry": {
+      "precision": 0.13333333333333333,
+      "recall": 0.42105263157894735,
+      "f1-score": 0.20253164556962025,
+      "support": 19.0
+    },
+    "douglas fir": {
+      "precision": 0.8878923766816144,
+      "recall": 0.6407766990291263,
+      "f1-score": 0.7443609022556391,
+      "support": 309.0
+    },
+    "english oak": {
+      "precision": 0.4782608695652174,
+      "recall": 0.6875,
+      "f1-score": 0.5641025641025641,
+      "support": 224.0
+    },
+    "european ash": {
+      "precision": 0.5936395759717314,
+      "recall": 0.49411764705882355,
+      "f1-score": 0.5393258426966292,
+      "support": 340.0
+    },
+    "european beech": {
+      "precision": 0.7083333333333334,
+      "recall": 0.7377358490566037,
+      "f1-score": 0.722735674676525,
+      "support": 530.0
+    },
+    "european larch": {
+      "precision": 0.6306306306306306,
+      "recall": 0.5426356589147286,
+      "f1-score": 0.5833333333333334,
+      "support": 129.0
+    },
+    "japanese larch": {
+      "precision": 0.8093023255813954,
+      "recall": 0.7802690582959642,
+      "f1-score": 0.7945205479452054,
+      "support": 223.0
+    },
+    "linden": {
+      "precision": 0.08823529411764706,
+      "recall": 0.3333333333333333,
+      "f1-score": 0.13953488372093023,
+      "support": 9.0
+    },
+    "norway spruce": {
+      "precision": 0.8167053364269141,
+      "recall": 0.9182608695652174,
+      "f1-score": 0.8645108473188703,
+      "support": 1150.0
+    },
+    "poplar": {
+      "precision": 0.8,
+      "recall": 0.3333333333333333,
+      "f1-score": 0.47058823529411764,
+      "support": 36.0
+    },
+    "red oak": {
+      "precision": 0.6244725738396625,
+      "recall": 0.7789473684210526,
+      "f1-score": 0.6932084309133489,
+      "support": 190.0
+    },
+    "scots pine": {
+      "precision": 0.8184019370460048,
+      "recall": 0.9428172942817294,
+      "f1-score": 0.8762151652624757,
+      "support": 717.0
+    },
+    "sessile oak": {
+      "precision": 0.6183206106870229,
+      "recall": 0.27,
+      "f1-score": 0.37587006960556846,
+      "support": 300.0
+    },
+    "silver fir": {
+      "precision": 0.821917808219178,
+      "recall": 0.6060606060606061,
+      "f1-score": 0.6976744186046512,
+      "support": 99.0
+    },
+    "sycamore maple": {
+      "precision": 0.5302325581395348,
+      "recall": 0.36538461538461536,
+      "f1-score": 0.43263757115749524,
+      "support": 312.0
+    },
+    "weymouth pine": {
+      "precision": 0.7833333333333333,
+      "recall": 0.573170731707317,
+      "f1-score": 0.6619718309859155,
+      "support": 82.0
+    },
+    "accuracy": 0.7081184336198663,
+    "macro avg": {
+      "precision": 0.618478892208068,
+      "recall": 0.5882605811731789,
+      "f1-score": 0.5801537412620538,
+      "support": 5235.0
+    },
+    "weighted avg": {
+      "precision": 0.7129259848716222,
+      "recall": 0.7081184336198663,
+      "f1-score": 0.6994757899278682,
+      "support": 5235.0
+    }
+  }
+}

@@ -129,3 +129,34 @@ use the CPU installation instructions at https://pytorch.org/get-started/locally
 The initial trained checkpoint, experiment results, and small preparation metadata
 are included in Git. Raw GeoJSON datasets, archives, large tensor/feature caches,
 the downloaded original encoder, and the Python environment remain local.
+
+
+## AOZ - Spatial CNN Baseline
+In addition to the SSL4EO temporal approach, this repository includes a spatial Convolutional Neural Network (CNN) for tree species classification.
+
+The CNN reuses the shared data preparation pipeline and is implemented independently of the existing SSL4EO model.
+
+### Implementation
+- CNN scripts: `baselines/spatial_cnn/`
+- Trained model and results: `runs/spatial_cnn/`
+- Documentation: [Spatial CNN README](baselines/spatial_cnn/README.md)
+
+### Prediction
+Run from the repository root:
+
+    python baselines/spatial_cnn/predict.py \
+      --checkpoint runs/spatial_cnn/best.pt \
+      --input runs/ssl4eo_temporal/unlabeled_example.geojson \
+      --output /tmp/cnn_predictions.csv
+
+### Compatibility Verification
+Both implementations were tested in the same
+Python 3.12 environment.
+
+- All 5 original unit tests passed.
+- Both models processed the same 20 input samples.
+- Both generated 19 successful predictions.
+- Both rejected the same sample due to insufficient
+  observations.
+- Both produced identical output column structures.
+- The original SSL4EO Python scripts remain unchanged.

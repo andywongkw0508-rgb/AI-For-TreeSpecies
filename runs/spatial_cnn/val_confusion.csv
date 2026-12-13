@@ -1,0 +1,20 @@
+true / predicted,alder,birch,black pine,cherry,douglas fir,english oak,european ash,european beech,european larch,japanese larch,linden,norway spruce,poplar,red oak,scots pine,sessile oak,silver fir,sycamore maple,weymouth pine
+alder,213,0,5,2,0,17,17,11,2,2,2,10,0,5,0,18,0,4,0
+birch,0,479,0,0,5,0,0,0,0,0,0,0,30,0,70,0,4,0,2
+black pine,3,0,19,0,0,1,7,5,0,1,0,3,0,5,0,0,0,0,0
+cherry,0,3,4,4,0,2,4,4,4,5,0,2,0,0,0,0,0,3,0
+douglas fir,0,19,0,0,169,0,0,0,0,0,0,0,0,0,45,0,5,0,1
+english oak,21,0,7,1,0,210,14,11,4,3,4,5,0,15,0,97,0,7,0
+european ash,19,0,0,5,0,6,238,44,4,3,1,4,0,3,0,13,0,52,0
+european beech,14,0,11,6,0,15,43,650,7,7,0,17,0,2,0,14,0,16,0
+european larch,4,0,2,1,0,4,8,13,124,31,0,10,0,0,0,1,0,0,0
+japanese larch,3,0,6,0,0,2,4,4,13,102,1,4,0,0,0,0,0,0,0
+linden,1,0,1,0,0,0,9,0,0,0,6,0,0,0,0,0,0,7,0
+norway spruce,11,0,8,1,0,3,5,44,18,3,1,469,0,6,1,2,0,5,0
+poplar,0,64,0,0,0,0,0,0,0,0,0,0,55,0,1,0,0,0,0
+red oak,15,0,19,0,0,24,1,4,0,0,0,0,0,116,0,15,0,13,0
+scots pine,0,66,0,0,9,0,0,0,0,0,0,0,0,0,759,0,11,0,4
+sessile oak,7,0,6,2,0,46,6,10,2,0,0,10,0,63,0,141,0,10,0
+silver fir,0,9,0,0,4,0,0,0,0,0,0,0,0,0,22,0,48,0,0
+sycamore maple,9,0,5,20,0,13,104,42,10,0,16,8,0,16,0,7,0,168,0
+weymouth pine,0,6,0,0,1,0,0,0,0,0,0,0,0,0,6,0,0,0,8

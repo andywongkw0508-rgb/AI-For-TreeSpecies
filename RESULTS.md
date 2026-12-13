@@ -92,3 +92,57 @@ Confidence values are uncalibrated softmax scores. For new locations, reproduce 
 - [SSL4EO-S12 research repository](https://github.com/zhu-xlab/SSL4EO-S12)
 - [SSL4EO-S12 paper](https://arxiv.org/abs/2211.07044)
 - [TorchGeo pretrained model and license](https://huggingface.co/torchgeo/resnet18_sentinel2_all_moco)
+
+
+## AOZ - Spatial CNN Baseline Results
+
+The spatial CNN was trained from scratch using the shared TreeSatAI data preparation pipeline.
+
+Both models use the same dataset fingerprint, geographic splits, class definitions and training normalisation.
+
+### Dataset Splits
+
+| Split | Samples |
+|---|---:|
+| Training | 26,863 |
+| Validation | 5,748 |
+| Internal test | 5,235 |
+
+### Model Performance Comparison
+
+| Metric | SSL4EO Temporal | Spatial CNN |
+|---|---:|---:|
+| Validation Accuracy | 66.21% | 69.21% |
+| Validation Macro-F1 | 0.5453 | 0.5727 |
+| Internal Test Accuracy | 67.85% | 70.81% |
+| Internal Test Macro-F1 | 0.5466 | 0.5802 |
+
+The spatial CNN achieved an improvement of 2.96 percentage points in internal test accuracy and 3.36 percentage points in internal test macro-F1.
+
+### CNN Training Configuration
+
+- Architecture: Two 3x3 convolution blocks
+- Optimiser: AdamW
+- Learning rate: 0.001
+- Batch size: 128
+- Random seed: 42
+- Maximum epochs: 20
+- Best checkpoint: Epoch 19
+- Early stopping patience: 5
+- Model selection: Validation macro-F1
+- Data augmentation: Rotations and flips
+
+### Additional CNN Test Metrics
+
+- Weighted F1: 0.6995
+- Top-3 accuracy: 91.67%
+
+### Conclusion
+
+The spatial CNN achieved higher accuracy and macro-F1 on the shared internal geographic test split in the recorded experiments.
+
+The comparison evaluates two complete pipelines, including differences in architecture, pretraining, feature processing and training strategy.
+
+Evaluation on the instructor's independent test dataset remains pending.
+
+Detailed CNN results and confusion matrices are available in `runs/spatial_cnn/`.
